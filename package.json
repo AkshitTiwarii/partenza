@@ -1,0 +1,39 @@
+{
+  "name": "partenza",
+  "version": "0.1.0",
+  "description": "Split-flap boards, flip clocks, LED digits and every other retro display, drawn as animated SVG with no dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Akshit Tiwari",
+  "repository": { "type": "git", "url": "git+https://github.com/AkshitTiwarii/partenza.git" },
+  "homepage": "https://github.com/AkshitTiwarii/partenza#readme",
+  "bugs": { "url": "https://github.com/AkshitTiwarii/partenza/issues" },
+  "keywords": ["split-flap", "flip-clock", "seven-segment", "led", "lcd", "vfd", "nixie", "dot-matrix", "flip-dot", "odometer", "vu-meter", "retro", "display", "svg", "web-components", "react", "vue", "svelte"],
+  "main": "./src/index.js",
+  "module": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "unpkg": "./dist/partenza.min.js",
+  "jsdelivr": "./dist/partenza.min.js",
+  "bin": { "partenza": "./bin/partenza.js" },
+  "exports": {
+    ".": { "types": "./types/index.d.ts", "default": "./src/index.js" },
+    "./auto": "./src/auto.js",
+    "./render": { "types": "./types/index.d.ts", "default": "./src/render.js" },
+    "./catalogue": { "types": "./types/index.d.ts", "default": "./src/catalogue.js" },
+    "./react": { "types": "./types/react.d.ts", "default": "./src/wrappers/react.js" },
+    "./vue": "./src/wrappers/vue.js",
+    "./svelte": "./src/wrappers/svelte.js",
+    "./min": "./dist/partenza.min.js",
+    "./package.json": "./package.json"
+  },
+  "files": ["src", "dist", "bin", "types", "README.md", "FONTS.md", "CHANGELOG.md", "LICENSE"],
+  "sideEffects": ["./src/auto.js", "./dist/partenza.min.js"],
+  "scripts": {
+    "build": "esbuild src/auto.js --bundle --format=iife --global-name=Partenza --minify --outfile=dist/partenza.min.js",
+    "test": "node --test test/*.test.mjs"
+  },
+  "peerDependencies": { "react": ">=17", "vue": ">=3", "svelte": ">=3" },
+  "peerDependenciesMeta": { "react": { "optional": true }, "vue": { "optional": true }, "svelte": { "optional": true } },
+  "devDependencies": { "esbuild": "^0.24.0" },
+  "engines": { "node": ">=18" }
+}
