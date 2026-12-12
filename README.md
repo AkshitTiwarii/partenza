@@ -1,4 +1,19 @@
-# Partenza
+<p align="center">
+  <img src=".github/assets/banner.svg" alt="Partenza. Split-flap boards and retro displays as animated SVG." width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/AkshitTiwarii/partenza/blob/main/package.json"><img alt="zero dependencies" src="https://img.shields.io/badge/dependencies-0-ff6a2c?style=flat-square&labelColor=0d0d0c"></a>
+  <a href="https://github.com/AkshitTiwarii/partenza/tree/main/types"><img alt="TypeScript types included" src="https://img.shields.io/badge/types-included-ff6a2c?style=flat-square&labelColor=0d0d0c&logo=typescript&logoColor=white"></a>
+  <a href="https://github.com/AkshitTiwarii/partenza/blob/main/LICENSE"><img alt="MIT licence" src="https://img.shields.io/github/license/AkshitTiwarii/partenza?style=flat-square&labelColor=0d0d0c&color=ff6a2c"></a>
+  <a href="https://github.com/AkshitTiwarii/partenza/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/AkshitTiwarii/partenza?style=flat-square&labelColor=0d0d0c&color=ff6a2c&logo=github&logoColor=white"></a>
+  <a href="https://github.com/sponsors/AkshitTiwarii"><img alt="Sponsor on GitHub" src="https://img.shields.io/badge/sponsor-%E2%99%A5-ff6a2c?style=flat-square&labelColor=0d0d0c&logo=githubsponsors&logoColor=white"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/AkshitTiwarii/partenza/issues"><b>Issues</b></a>&nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="https://github.com/sponsors/AkshitTiwarii"><b>Sponsor</b></a>
+</p>
 
 Split-flap boards, flip clocks, LED digits and every other retro display, drawn as animated SVG.
 
@@ -175,6 +190,10 @@ The letters are outlines taken from Barlow Condensed, Oswald, Bitter and Nunito,
 npm test          # draws every kind, skin, housing and preset
 npm run build     # writes dist/partenza.min.js
 ```
+
+## Support
+
+If Partenza puts a departure board in your project, you can support the work by [sponsoring me on GitHub](https://github.com/sponsors/AkshitTiwarii). A star on this repository also helps other people find it, and bug reports and ideas are welcome in the [issues](https://github.com/AkshitTiwarii/partenza/issues).
 
 ## License
 
