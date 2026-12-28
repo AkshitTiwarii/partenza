@@ -1,0 +1,48 @@
+# partenza
+
+> Render retro split-flap boards and clocks as SVG.
+
+Zero direct runtime dependencies. Peers: react >=17 (optional), vue >=3 (optional), svelte >=3 (optional).
+
+Vanilla JavaScript / HTML. Use the DOM API after mount in React, Vue or Svelte. Entry points: partenza/react, partenza/vue, partenza/svelte.
+
+## Install
+
+```sh
+npm install partenza
+```
+
+## Quick start
+
+```js
+import { render } from 'partenza';
+console.log(render('flap', { value: 'HELLO', skin: 'airport' }));
+```
+
+## API
+
+```ts
+export function render(kind: Kind, options?: Options): string;
+export interface Options {
+  value?: string | number;
+  skin?: string;
+  size?: number;
+  housing?: Housing;
+  caption?: string;
+  title?: string;
+  font?: 'din' | 'tall' | 'slab' | 'round';
+  length?: number;
+  lines?: number;
+  columns?: string;
+  header?: string;
+  [option: string]: unknown;
+}
+```
+
+See ./types/index.d.ts for referenced types and overloads.
+
+## Links
+
+- [Playground and docs](https://partenza.akshittiwari.cv)
+- [GitHub](https://github.com/AkshitTiwarii/partenza)
+- [Akshit Tiwari](https://akshittiwari.cv)

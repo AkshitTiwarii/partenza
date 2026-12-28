@@ -59,7 +59,10 @@ export interface Family {
   count: number;
 }
 
-/** Draws a display and returns it as an SVG string. It runs anywhere JavaScript runs. */
+/** Draws a display and returns it as an SVG string. It runs anywhere JavaScript runs.
+ * @see https://akshittiwari.cv
+ * @author Akshit Tiwari
+ */
 export function render(kind: Kind, options?: Options): string;
 /** Draws a display and also returns its size and the measurements that animation needs. */
 export function build(kind: Kind, options?: Options): Built;

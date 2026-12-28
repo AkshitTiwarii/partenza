@@ -1,13 +1,22 @@
-<p align="center">
-  <img src=".github/assets/banner.svg" alt="Partenza. Split-flap boards and retro displays as animated SVG." width="100%">
-</p>
+[![npm](https://img.shields.io/npm/v/partenza?style=flat-square)](https://www.npmjs.com/package/partenza) [![Weekly downloads](https://img.shields.io/npm/dw/partenza?style=flat-square)](https://www.npmjs.com/package/partenza) [![Bundle size](https://img.shields.io/bundlephobia/minzip/partenza?style=flat-square)](https://bundlephobia.com/package/partenza) [![Direct dependencies](https://img.shields.io/badge/dependencies-0-238636?style=flat-square)](https://www.npmjs.com/package/partenza?activeTab=dependencies) [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](https://github.com/AkshitTiwarii/partenza/blob/main/LICENSE) [![GitHub stars](https://img.shields.io/github/stars/AkshitTiwarii/partenza?style=flat-square)](https://github.com/AkshitTiwarii/partenza/stargazers)
+
+# Partenza
+
+Render retro split-flap boards and clocks as SVG.
+
+**[Try the live playground](https://partenza.akshittiwari.cv)** · [Akshit Tiwari](https://akshittiwari.cv)
+
+```sh
+npm install partenza
+```
+
+```js
+import { render } from 'partenza';
+console.log(render('flap', { value: 'HELLO', skin: 'airport' }));
+```
 
 <p align="center">
-  <a href="https://github.com/AkshitTiwarii/partenza/blob/main/package.json"><img alt="zero dependencies" src="https://img.shields.io/badge/dependencies-0-ff6a2c?style=flat-square&labelColor=0d0d0c"></a>
-  <a href="https://github.com/AkshitTiwarii/partenza/tree/main/types"><img alt="TypeScript types included" src="https://img.shields.io/badge/types-included-ff6a2c?style=flat-square&labelColor=0d0d0c&logo=typescript&logoColor=white"></a>
-  <a href="https://github.com/AkshitTiwarii/partenza/blob/main/LICENSE"><img alt="MIT licence" src="https://img.shields.io/github/license/AkshitTiwarii/partenza?style=flat-square&labelColor=0d0d0c&color=ff6a2c"></a>
-  <a href="https://github.com/AkshitTiwarii/partenza/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/AkshitTiwarii/partenza?style=flat-square&labelColor=0d0d0c&color=ff6a2c&logo=github&logoColor=white"></a>
-  <a href="https://github.com/sponsors/AkshitTiwarii"><img alt="Sponsor on GitHub" src="https://img.shields.io/badge/sponsor-%E2%99%A5-ff6a2c?style=flat-square&labelColor=0d0d0c&logo=githubsponsors&logoColor=white"></a>
+  <img src="https://raw.githubusercontent.com/AkshitTiwarii/partenza/main/.github/assets/banner.svg" alt="Partenza. Split-flap boards and retro displays as animated SVG." width="100%">
 </p>
 
 <p align="center">
@@ -198,3 +207,11 @@ If Partenza puts a departure board in your project, you can support the work by 
 ## License
 
 MIT. Copyright 2026 Akshit Tiwari.
+
+## More Open-Source Libraries by Akshit Tiwari
+
+[Pocket Worlds](https://pocketworld.akshittiwari.cv) · [Presence](https://presence.akshittiwari.cv) · [Blinkkin](https://blinkkin.akshittiwari.cv) · [Doodlekit](https://doodlekit.akshittiwari.cv)  
+[Chartcoal](https://chartcoal.akshittiwari.cv) · [Decoupage](https://decoupage.akshittiwari.cv) · [Holofoil](https://holofoil.akshittiwari.cv) · [Keyart](https://keyart.akshittiwari.cv)  
+[Lunetta](https://lunetta.akshittiwari.cv) · [Penned](https://penned.akshittiwari.cv) · [Toran](https://toran.akshittiwari.cv)
+
+[Explore the collection](https://akshittiwari.cv) · If this saved you time, drop a [⭐ on GitHub](https://github.com/AkshitTiwarii/partenza) or follow [@akshittiwarii](https://x.com/akshittiwarii).

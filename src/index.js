@@ -9,4 +9,4 @@ export { faces } from './text.js';
 export { formatDate, formatSpan, formatNumber, modeValue, MODES } from './modes.js';
 export { define, usePresets, PartenzaElement, TAGS, ATTRS } from './element.js';
 export { presets, families, preset, renderPreset } from './catalogue.js';
-export const version = '0.1.0';
+export const version = '0.1.1';

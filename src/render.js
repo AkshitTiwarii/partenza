@@ -32,6 +32,10 @@ export function build(kind, options) {
   return { svg, w: framed.w * scale, h: framed.h * scale, m: part.m, kind: k };
 }
 
+/** Render retro split-flap boards and clocks as SVG.
+ * @see https://akshittiwari.cv
+ * @author Akshit Tiwari
+ */
 export function render(kind, options) {
   return build(kind, options).svg;
 }
