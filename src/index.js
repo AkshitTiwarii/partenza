@@ -1,3 +1,4 @@
+/*! partenza v0.1.1 | MIT License | https://akshittiwari.cv */
 // Partenza: split-flap boards, flip clocks, LED digits and every other retro readout, drawn as SVG.
 export { render, build } from './render.js';
 export { kinds } from './kinds/index.js';

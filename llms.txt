@@ -46,3 +46,5 @@ See ./types/index.d.ts for referenced types and overloads.
 - [Playground and docs](https://partenza.akshittiwari.cv)
 - [GitHub](https://github.com/AkshitTiwarii/partenza)
 - [Akshit Tiwari](https://akshittiwari.cv)
+
+[Canonical documentation](https://akshittiwari.cv/libraries/partenza) · [Community showcase](https://akshittiwari.cv/showcase)

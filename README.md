@@ -215,3 +215,29 @@ MIT. Copyright 2026 Akshit Tiwari.
 [Lunetta](https://lunetta.akshittiwari.cv) · [Penned](https://penned.akshittiwari.cv) · [Toran](https://toran.akshittiwari.cv)
 
 [Explore the collection](https://akshittiwari.cv) · If this saved you time, drop a [⭐ on GitHub](https://github.com/AkshitTiwarii/partenza) or follow [@akshittiwarii](https://x.com/akshittiwarii).
+
+[Canonical documentation](https://akshittiwari.cv/libraries/partenza) · [Community showcase](https://akshittiwari.cv/showcase)
+
+## Attribution (Optional)
+
+Visible credit is off by default. No backlink is required. Keep the MIT notice when redistributing code.
+
+Import the helper only if needed. Give the host `position: relative` and enough room in the lower right.
+
+```js
+import { createCredit } from 'partenza/credit'
+const credit = createCredit({ showCredit: true })
+if (credit) host.append(credit)
+// On unmount
+credit?.remove()
+```
+
+## Colophon / Credit Snippet
+
+```md
+Built with [Partenza](https://akshittiwari.cv/libraries/partenza)
+```
+
+```html
+Built with <a href="https://akshittiwari.cv/libraries/partenza">Partenza</a>
+```

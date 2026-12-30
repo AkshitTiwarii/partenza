@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/*! partenza v0.1.1 | MIT License | https://akshittiwari.cv */
 // Draws any Partenza display to an SVG file from the command line.
 import { writeFileSync } from 'node:fs';
 import { render, kinds, presets, families, renderPreset, housings, version } from '../src/index.js';

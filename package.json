@@ -7,13 +7,13 @@
   "author": {
     "name": "Akshit Tiwari",
     "email": "akshittiwari29@gmail.com",
-    "url": "https://akshittiwari.cv"
+    "url": "https://akshittiwari.cv/libraries/partenza"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/AkshitTiwarii/partenza.git"
   },
-  "homepage": "https://partenza.akshittiwari.cv",
+  "homepage": "https://akshittiwari.cv/libraries/partenza",
   "bugs": {
     "url": "https://github.com/AkshitTiwarii/partenza/issues"
   },
@@ -60,7 +60,11 @@
     "./vue": "./src/wrappers/vue.js",
     "./svelte": "./src/wrappers/svelte.js",
     "./min": "./dist/partenza.min.js",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./credit": {
+      "types": "./credit.d.mts",
+      "default": "./credit.mjs"
+    }
   },
   "files": [
     "src",
@@ -71,14 +75,16 @@
     "FONTS.md",
     "CHANGELOG.md",
     "LICENSE",
-    "llms.txt"
+    "llms.txt",
+    "credit.mjs",
+    "credit.d.mts"
   ],
   "sideEffects": [
     "./src/auto.js",
     "./dist/partenza.min.js"
   ],
   "scripts": {
-    "build": "esbuild src/auto.js --bundle --format=iife --global-name=Partenza --minify --outfile=dist/partenza.min.js --banner:js=\"/*! partenza | MIT License | Akshit Tiwari (https://akshittiwari.cv) */\"",
+    "build": "esbuild src/auto.js --bundle --format=iife --global-name=Partenza --minify --outfile=dist/partenza.min.js --banner:js=\"/*! partenza v0.1.1 | MIT License | https://akshittiwari.cv */\" --legal-comments=none",
     "test": "node --test test/*.test.mjs"
   },
   "peerDependencies": {
@@ -110,7 +116,7 @@
     },
     {
       "type": "individual",
-      "url": "https://akshittiwari.cv"
+      "url": "https://akshittiwari.cv/libraries/partenza"
     }
   ]
 }

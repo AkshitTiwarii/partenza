@@ -1,3 +1,4 @@
+/*! partenza v0.1.1 | MIT License | https://akshittiwari.cv */
 // React components. Each one renders the matching custom element and passes its props on as attributes.
 import { createElement, forwardRef, useEffect } from 'react';
 import { define, usePresets } from '../element.js';

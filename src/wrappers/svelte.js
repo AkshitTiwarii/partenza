@@ -1,3 +1,4 @@
+/*! partenza v0.1.1 | MIT License | https://akshittiwari.cv */
 // A Svelte action: <div use:display={{ kind: 'flap', value: 'HELLO', skin: 'airport' }} />
 // It works in Svelte 3, 4 and 5. You can also write the <pz-flap> tags directly in a Svelte file.
 import { define, usePresets } from '../element.js';

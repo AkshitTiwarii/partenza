@@ -1,3 +1,4 @@
+/*! partenza v0.1.1 | MIT License | https://akshittiwari.cv */
 // Vue components. Each one renders the matching custom element and passes its attributes on.
 // Tell the Vue compiler that tags starting with "pz-" are custom elements if you write them in templates yourself.
 import { defineComponent, h, onMounted } from 'vue';

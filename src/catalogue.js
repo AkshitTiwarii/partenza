@@ -1,3 +1,4 @@
+/*! partenza v0.1.1 | MIT License | https://akshittiwari.cv */
 // The catalogue: named, ready-made displays. Each one is a kind plus a set of options, so
 // <pz-display preset="departures-hall"> or renderPreset('departures-hall') draws it in one line.
 import { render } from './render.js';

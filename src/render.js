@@ -1,3 +1,4 @@
+/*! partenza v0.1.1 | MIT License | https://akshittiwari.cv */
 // Turns a kind and its options into one SVG string. This works anywhere JavaScript runs.
 import { hash, n } from './util.js';
 import { kinds } from './kinds/index.js';
